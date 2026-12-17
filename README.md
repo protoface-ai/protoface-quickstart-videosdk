@@ -1,10 +1,12 @@
 # Protoface Quickstart for VideoSDK AI Agents
 
-This quickstart is the easiest way to serve a Protoface Avatar connected to a VideoSDK AI Agent. Simply follow the steps listed below.
+Add a Protoface Realtime avatar to a VideoSDK AI agent.
 
 ## About Protoface
 
-Protoface Realtime provides high-quality, low-cost real-time AI avatars for AI agents, assistants, and applications. Protoface provides the cheapest AI video generation API for leading models, with ultra-low-cost hosted inference for text-to-video and image-to-video generation.
+Protoface provides low-cost APIs for frontier LLMs, generative media, and realtime avatars. Power coding agents, generate video, images, audio, and 3D assets, or add a live avatar to your voice agent—all with one API key. Pay as you go, with no required subscription.
+
+For text generation and coding agents, start with [LLM Quickstart](https://docs.protoface.com/guides/llm-inference).
 
 Get a **free** API key at [protoface.com](https://protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart-videosdk).
 
